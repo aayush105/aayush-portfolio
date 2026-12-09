@@ -25,6 +25,14 @@ import h2dc2 from "../images/H2DC Mockup/h2dc-intermediate.png";
 import h2dc3 from "../images/H2DC Mockup/h2dc-final-result.png";
 import ioe from "../images/ioe.png";
 
+import atHome from "../images/Arcade Tracker/homepage.png";
+import atDash1 from "../images/Arcade Tracker/dashboard-1.png";
+import atDash2 from "../images/Arcade Tracker/dashboard-2.png";
+import atCalc from "../images/Arcade Tracker/calculator.png";
+import atSwags from "../images/Arcade Tracker/swags.png";
+import atHome2 from "../images/Arcade Tracker/home-2.png";
+import atResources from "../images/Arcade Tracker/resources.png";
+
 export const bio = {
   name: "Aayush Shrestha",
   roles: [
@@ -350,6 +358,40 @@ export const projects = [
   },
   {
     num: "03",
+    badge: "Personal · Community Tool",
+    title: "Arcade Tracker",
+    desc: "Community tool for Google Cloud Arcade participants to calculate skill, game, and trivia points from public profiles, track facilitator milestone bonuses, and monitor live swag tier progress.",
+    tools: ["TypeScript", "React.js", "Tailwind CSS", "REST APIs"],
+    links: [
+      {
+        label: "Live",
+        icon: LIVE_ICON,
+        href: "https://arcade.aayushshrestha7.com.np/",
+      },
+    ],
+    team: [
+      {
+        name: "Aayush Shrestha",
+        src: "https://avatars.githubusercontent.com/u/115408327?v=4",
+        github: "https://github.com/aayush105",
+        linkedin: "https://www.linkedin.com/in/aayushrestha/",
+        alt: "AS",
+      },
+    ],
+    images: [
+      atHome,
+      atDash1,
+      atDash2,
+      atCalc,
+      atSwags,
+      atHome2,
+      atResources,
+    ],
+    lang: "TypeScript",
+    langColor: "#3178c6",
+  },
+  {
+    num: "04",
     badge: "Personal · AI-Powered",
     title: "IntervueAI",
     desc: "AI-powered interview prep platform generating role-specific questions via Google GenAI. JWT auth, smart pinning, notes, PDF exports, and Cloudinary image handling.",
@@ -387,7 +429,7 @@ export const projects = [
     langColor: "#f1e05a",
   },
   {
-    num: "04",
+    num: "05",
     badge: "🏆 Best Major Project — KEC",
     title: "Hand Drawn → Digital Circuit",
     desc: "Converts hand-drawn circuits to digital schematics with 90% component recognition. YOLO for detection, Hough Transform for lines, Schemdraw for rendering. 40% accuracy boost.",
@@ -427,7 +469,7 @@ export const projects = [
     langColor: "#3572A5",
   },
   {
-    num: "05",
+    num: "06",
     badge: "Personal · Mobile App",
     title: "ShelfShare",
     desc: "Community-driven mobile app for sharing and discovering book recommendations. Ratings, dynamic home feed, pull-to-refresh, and a RESTful backend on Render.com.",
@@ -453,7 +495,7 @@ export const projects = [
     langColor: "#f1e05a",
   },
   {
-    num: "06",
+    num: "07",
     badge: "Academic · Full Stack",
     title: "IOE Result & Notice Viewer",
     desc: "Result status, notice viewing, subscriptions and automated email notifications using Python, Django, SQL, OCR and web scraping.",
