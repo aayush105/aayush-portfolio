@@ -65,15 +65,35 @@ function EducationCard({ e }) {
           )}
         </div>
       </div>
-      <div
-        className="text-[13px] text-muted2 leading-[1.7] pt-[20px] border-t border-border mt-auto"
-        dangerouslySetInnerHTML={{
-          __html: e.detail.replace(
-            "78.43%",
-            '<strong style="color:var(--accent)">78.43%</strong>',
-          ),
-        }}
-      />
+      <div className="pt-[20px] border-t border-border mt-auto flex flex-col gap-[10px]">
+        <div
+          className="text-[13px] text-muted2 leading-[1.7]"
+          dangerouslySetInnerHTML={{
+            __html: e.detail.replace(
+              "78.43%",
+              '<strong style="color:var(--accent)">78.43%</strong>',
+            ),
+          }}
+        />
+        {e.publication && (
+          <div className="text-[12px] text-muted2 leading-[1.6] bg-surface2/60 border border-border rounded-[10px] p-[12px]">
+            <span className="text-[10px] font-mono uppercase tracking-[0.08em] text-accent font-semibold mr-[6px]">
+              Research · {e.publication.role}:
+            </span>
+            <span>“{e.publication.title}”</span>{" "}
+            {e.publication.doi && (
+              <a
+                href={e.publication.doi}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-[3px] text-[10px] font-mono uppercase tracking-[0.06em] text-accent font-semibold no-underline hover:underline ml-[4px]"
+              >
+                DOI ↗
+              </a>
+            )}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

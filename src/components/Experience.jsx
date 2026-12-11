@@ -19,12 +19,26 @@ function ExpCard({ exp }) {
             <img
               src={exp.logo}
               alt={exp.company}
-              className="w-[40px] h-[40px] rounded-[6px] object-cover border border-border transition-transform duration-[400ms] group-hover:scale-105"
+              className="w-[40px] h-[40px] rounded-[6px] object-contain bg-surface p-[4px] border border-border transition-transform duration-[400ms] group-hover:scale-105"
             />
           )}
           <div className="flex flex-col justify-center">
             <div className="font-syne text-[16px] font-bold text-accent transition-colors duration-[400ms] flex items-center gap-[6px] leading-none">
-              {exp.company}
+              {exp.url ? (
+                <a
+                  href={exp.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent no-underline hover:underline inline-flex items-center gap-[4px]"
+                >
+                  <span>{exp.company}</span>
+                  <span className="text-[12px]" aria-hidden="true">
+                    ↗
+                  </span>
+                </a>
+              ) : (
+                exp.company
+              )}
               <svg
                 className="w-[14px] h-[14px] text-accent"
                 viewBox="0 0 24 24"

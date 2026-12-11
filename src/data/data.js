@@ -47,6 +47,7 @@ export const bio = {
   github: "https://github.com/aayush105",
   linkedin: "https://www.linkedin.com/in/aayushrestha/",
   twitter: "https://twitter.com/aayushrestha5",
+  youtube: "https://www.youtube.com/@Er.Shinux",
   resume: "/cv.pdf",
   email: "sthaaayush105@gmail.com",
   phone: "+977-9861167105",
@@ -63,15 +64,16 @@ export const experience = [
   {
     period: "May 2024 — Present",
     company: "Softshala Nepal",
+    url: "https://softshalanepal.com/",
     location: "Tinkune-32, Kathmandu",
     role: "Frontend Developer",
     logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAnqQygJpRhaJhgxZqB0IhKoL35XeovD66vjddghdS4w&s",
     bullets: [
-      "Optimized frontend performance using code-splitting, lazy loading, and SSR, reducing load time by 25%.",
-      "Improved SEO rankings and organic traffic by 20% through structured metadata, semantic HTML, and Next.js SSR.",
-      "Developed and deployed a Chrome Extension used for stock analysis, integrating with Meroshare, TMS, and NEPSE platforms.",
-      "Implemented structured Git workflows (branching, PR reviews), reducing merge conflicts by 50% and improving team productivity.",
-      "Improved overall user engagement and retention through performance optimization and real-time data handling.",
+      "Developed and maintained application features using React.js and Next.js, integrating REST APIs and handling real-time stock data to deliver reliable and responsive user experiences.",
+      "Optimized Next.js application performance using code-splitting, lazy loading, and SSR, reducing load time by 25%.",
+      "Improved SEO and organic traffic by 20% through server-side rendering, semantic HTML, and structured metadata.",
+      "Developed a Chrome extension integrating with Meroshare, TMS, and NEPSE, providing stock insights and portfolio management features.",
+      "Improved team workflows through Git branching and PR reviews, reducing merge conflicts by 50%.",
     ],
     tags: [
       "ReactJS",
@@ -84,6 +86,23 @@ export const experience = [
       "REST APIs",
       "HTML / CSS",
       "Chakra UI",
+    ],
+  },
+  {
+    period: "Aug 2026 — Present",
+    company: "Er. Shinux",
+    url: "https://www.youtube.com/@Er.Shinux",
+    location: "YouTube · Technical Tutorials",
+    role: "Google Cloud Arcade Lab Walkthroughs",
+    logo: "https://cdn.simpleicons.org/youtube/FF0000",
+    bullets: [
+      "Create step-by-step Google Cloud Arcade lab walkthroughs covering hands-on tasks and command-line workflows.",
+    ],
+    tags: [
+      "Google Cloud",
+      "Arcade Labs",
+      "CLI Workflows",
+      "Technical Tutorials",
     ],
   },
 ];
@@ -311,7 +330,14 @@ export const projects = [
     title: "ShareHub Nepal",
     featured: true,
     desc: "A real-time stock market platform serving 15,000+ daily users with live market analysis for Nepalese investors. Redux + React-Query cut API redundancies by 25% and improved user retention by 20%.",
-    tools: ["Next.js", "Redux", "TypeScript", "Tailwind CSS", "React-Query"],
+    tools: [
+      "Next.js",
+      "Redux",
+      "TypeScript",
+      "Tailwind CSS",
+      "React-Query",
+      "REST APIs",
+    ],
     links: [
       // { label: "GitHub", icon: GH_ICON, href: "https://github.com/aayush105" },
       { label: "Live", icon: LIVE_ICON, href: "https://sharehubnepal.com/" },
@@ -378,15 +404,7 @@ export const projects = [
         alt: "AS",
       },
     ],
-    images: [
-      atHome,
-      atDash1,
-      atDash2,
-      atCalc,
-      atSwags,
-      atHome2,
-      atResources,
-    ],
+    images: [atHome, atDash1, atDash2, atCalc, atSwags, atHome2, atResources],
     lang: "TypeScript",
     langColor: "#3178c6",
   },
@@ -398,6 +416,7 @@ export const projects = [
     tools: [
       "React.js",
       "Node.js",
+      "Express.js",
       "MongoDB",
       "Tailwind CSS",
       "JWT",
@@ -433,7 +452,7 @@ export const projects = [
     badge: "🏆 Best Major Project — KEC",
     title: "Hand Drawn → Digital Circuit",
     desc: "Converts hand-drawn circuits to digital schematics with 90% component recognition. YOLO for detection, Hough Transform for lines, Schemdraw for rendering. 40% accuracy boost.",
-    tools: ["Python", "YOLO", "Streamlit", "Schemdraw", "PySpice"],
+    tools: ["Python", "YOLO", "Streamlit", "DBSCAN", "Schemdraw", "PySpice"],
     links: [
       { label: "GitHub", icon: GH_ICON, href: "https://github.com/H2DC" },
     ],
@@ -473,7 +492,7 @@ export const projects = [
     badge: "Personal · Mobile App",
     title: "ShelfShare",
     desc: "Community-driven mobile app for sharing and discovering book recommendations. Ratings, dynamic home feed, pull-to-refresh, and a RESTful backend on Render.com.",
-    tools: ["React Native", "Expo", "Node.js", "MongoDB", "JWT"],
+    tools: ["React Native", "Expo", "Node.js", "Express.js", "MongoDB", "JWT"],
     links: [
       {
         label: "GitHub",
@@ -530,12 +549,18 @@ export const education = [
     type: "University",
     degree: "Bachelor in Computer Engineering",
     institution: "Kantipur Engineering College, TU",
-    period: "Aug 2020 — Jul 2024",
+    period: "Aug 2019 — Jul 2024",
     detail: "Overall: 78.43% · Scholarship for academic excellence.",
     logo: "https://kec.edu.np/wp-content/uploads/2024/06/KEC-College-logo-2-1.png",
     grade: "78.43%",
     linkedin:
       "https://www.linkedin.com/feed/update/urn:li:activity:7220104477364604929/",
+    publication: {
+      role: "Co-author (Second Author)",
+      title:
+        "Lightweight Parasitic Egg Detection using Modified YOLOv11 with Ghost Convolutions, Hybrid SimAM-ECA Attention, and DropBlock Regularization",
+      doi: "https://doi.org/10.3126/injet.v3i1.87020",
+    },
   },
   {
     type: "Higher Secondary",
@@ -569,7 +594,7 @@ export const education = [
 export const certifications = [
   {
     date: "Jun 2023 — Sep 2023",
-    title: "Java Package",
+    title: "Java Certification",
     org: "Broadway Infosys",
     desc: "Completed Core and Advanced Java training covering Servlets, JSP, Swing, and Spring.",
     linkedin:
@@ -584,16 +609,23 @@ export const certifications = [
       "https://www.linkedin.com/posts/aayushrestha_apifundamentals-postman-postmanstudent-activity-7156342486427131904-w2Y9?utm_source=share&utm_medium=member_desktop",
   },
   {
-    date: "Apr 2024",
-    title: "Google Cloud Learning",
+    date: "Hands-on & Challenge Labs",
+    title: "Google Cloud Skill Badges",
     org: "Google Cloud",
-    desc: "Completed multiple Google Cloud courses; received official merchandise as recognition.",
-    linkedin:
-      "https://www.linkedin.com/posts/aayushrestha_googlecloud-arcade-cloudcomputing-activity-7180915625978982400-cFs_?utm_source=share&utm_medium=member_desktop",
+    desc: "Earned Google Cloud skill badges by completing hands-on labs and challenge labs across cloud technologies.",
+    credly: "https://www.credly.com/users/aayushshrestha7/badges/credly",
   },
 ];
 
 export const achievements = [
+  {
+    date: "Apr 2024",
+    title: "Google Cloud Learning Achievement",
+    org: "Google Cloud",
+    desc: "Completed multiple Google Cloud labs and skill badges through Google Cloud Arcade, receiving official Google Cloud merchandise in recognition.",
+    linkedin:
+      "https://www.linkedin.com/posts/aayushrestha_googlecloud-arcade-cloudcomputing-activity-7180915625978982400-cFs_?utm_source=share&utm_medium=member_desktop",
+  },
   {
     date: "Oct 2023 & Oct 2024",
     title: "Frogtoberfest (2×)",
@@ -610,9 +642,9 @@ export const achievements = [
   },
   {
     date: "Dec 2024, Feb 2025",
-    title: "Hackathon Mentor",
-    org: "KEC-Hack-a-Lite 2081 & 2082",
-    desc: "Mentored 2 winning teams. Guided on system design, frontend architecture, API integration, and debugging.",
+    title: "Hackathon Mentor (2 Winning Teams)",
+    org: "KEC-Hack-a-Lite V2.0 & V3.0",
+    desc: "Mentored 2 winning teams on system design, frontend architecture, API integration, and debugging — securing 1st Prize at V2.0 and Most Innovative Solution at V3.0.",
     linkedin:
       "https://www.linkedin.com/posts/aakashrana7_kechackalite-aiforcare-aicompanion-activity-7437865395623030784-YCjg",
   },
